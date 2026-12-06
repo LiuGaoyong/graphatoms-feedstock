@@ -24,7 +24,7 @@ requirements:
     - python >=${{ python_min }}
     - tomli
     - ase >=3.20
-    - arrayff >= 0.2
+    - arrayff >=0.2
     - pymatgen >2023.6
     - rdkit >=2025
     - numpy >=2.0
